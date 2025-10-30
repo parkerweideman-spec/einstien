@@ -1,0 +1,113 @@
+:root {
+  --body-bg: #f5f5f7;
+  --header-bg: #c4d7e0;
+  --header-text: #222222;
+  --sidebar-bg: #d3e0ea;
+  --box-bg: #e9eff2;
+  --social-footer-bg: #bcccdc;
+  --social-footer-text: #222222;
+  --main-footer-bg: #a5b8c8;
+  --main-footer-text: #ffffff;
+  --text-color: #222222;
+  --paragraph-color: #333333;
+}
+
+body {
+  background-color: var(--body-bg);
+  font-family: "Georgia", serif;
+  margin: 0;
+  color: var(--paragraph-color);
+}
+
+header {
+  background-color: var(--header-bg);
+  color: var(--header-text);
+  text-align: center;
+  padding: 20px;
+  border-radius: 0 0 10px 10px;
+}
+
+h1 {
+  margin: 0;
+  font-family: "Times New Roman", serif;
+  letter-spacing: 1px;
+}
+
+/* Header Navigation Links */
+.nav-links a {
+  color: #1a4db3; /* elegant blue */
+  text-decoration: underline; /* always underlined */
+  font-weight: normal;
+  margin: 0 10px;
+}
+
+.nav-links a:hover {
+  color: #5b7db1; /* gentle hover color */
+}
+
+.grid-container {
+  display: grid;
+  grid-template-columns: 250px 1fr;
+  gap: 20px;
+  padding: 20px;
+}
+
+.sidebar {
+  background-color: var(--sidebar-bg);
+  color: var(--text-color);
+  padding: 15px;
+  border-radius: 10px;
+}
+
+.main-content {
+  display: grid;
+  grid-template-rows: repeat(auto-fit, minmax(150px, auto));
+  gap: 20px;
+}
+
+.box {
+  background-color: var(--box-bg);
+  color: var(--text-color);
+  padding: 15px;
+  border-radius: 10px;
+}
+
+.social-footer {
+  background-color: var(--social-footer-bg);
+  color: var(--social-footer-text);
+  text-align: center;
+  padding: 20px;
+}
+
+.social {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.social img {
+  width: 70px;
+  height: 70px;
+  border-radius: 5px;
+}
+
+.main-footer {
+  background-color: var(--main-footer-bg);
+  color: var(--main-footer-text);
+  text-align: center;
+  padding: 10px;
+  border-radius: 10px 10px 0 0;
+  margin-top: 10px;
+}
+
+@media only screen and (max-width: 500px) {
+  .grid-container {
+      grid-template-columns: 1fr;
+  }
+
+  .social img {
+      width: 60px;
+      height: 60px;
+  }
+}
